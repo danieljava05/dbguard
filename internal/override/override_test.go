@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/OriginalDaniel02/dbguard/internal/rules"
+	"github.com/danieljava05/dbguard/internal/rules"
 )
 
 func check(t *testing.T, sql string) ([]rules.Finding, []string) {

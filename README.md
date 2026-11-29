@@ -7,7 +7,7 @@
 Two tools in one binary. A **pre-flight checker** reads your Flyway (SQL or Java) or Liquibase migration, looks at how big the target tables really are, and tells you which statements will block writes, for roughly how long, and what to do instead. A **schema drift detector** catches when staging and production have quietly diverged from what your migrations say.
 
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
-[![CI](https://github.com/OriginalDaniel02/dbguard/actions/workflows/ci.yml/badge.svg)](https://github.com/OriginalDaniel02/dbguard/actions/workflows/ci.yml)
+[![CI](https://github.com/danieljava05/dbguard/actions/workflows/ci.yml/badge.svg)](https://github.com/danieljava05/dbguard/actions/workflows/ci.yml)
 ![Status](https://img.shields.io/badge/release-v0.3-blue)
 ![Go](https://img.shields.io/badge/built%20with-Go-00ADD8)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-12%2B-336791)
@@ -41,7 +41,7 @@ Knowing which operations are safe at scale usually lives in one senior engineer'
 
 ```bash
 # 1. Get the binary (see "Installation" for all options)
-go install github.com/OriginalDaniel02/dbguard/cmd/dbguard@latest
+go install github.com/danieljava05/dbguard/cmd/dbguard@latest
 
 # 2. Check a migration against a live database (read-only connection string)
 export DBGUARD_DSN='postgres://readonly_user:***@db.internal:5432/app'
@@ -155,7 +155,7 @@ Get the warning while you write the migration, not in the PR. The extension unde
 acknowledges a risk with an auditable `dbguard:ignore ... reason:` comment. It wraps the same `dbguard` binary your CI uses, so
 the editor and the pipeline always agree.
 
-Install the `.vsix` from the [releases page](https://github.com/OriginalDaniel02/dbguard/releases) (the extension needs `dbguard` 0.4.0 or newer on your `PATH`):
+Install the `.vsix` from the [releases page](https://github.com/danieljava05/dbguard/releases) (the extension needs `dbguard` 0.4.0 or newer on your `PATH`):
 
 ```bash
 code --install-extension dbguard-<version>.vsix
@@ -169,20 +169,20 @@ and troubleshooting: [vscode/README.md](vscode/README.md). The extension is test
 ### Homebrew (macOS and Linux)
 
 ```bash
-brew install OriginalDaniel02/tap/dbguard
+brew install danieljava05/tap/dbguard
 ```
 
 ### Scoop (Windows)
 
 ```powershell
-scoop bucket add dbguard https://github.com/OriginalDaniel02/scoop-bucket
+scoop bucket add dbguard https://github.com/danieljava05/scoop-bucket
 scoop install dbguard
 ```
 
 ### Docker
 
 ```bash
-docker run --rm -v "$PWD:/work:ro" -w /work ghcr.io/originaldaniel02/dbguard check db/migration
+docker run --rm -v "$PWD:/work:ro" -w /work ghcr.io/danieljava05/dbguard check db/migration
 ```
 
 A multi-architecture (amd64, arm64) image on `ghcr.io`. It is a good fit for CI systems without a dedicated integration (Jenkins,
@@ -190,7 +190,7 @@ CircleCI, Bitbucket, ...): `docker run` the same command.
 
 ### Prebuilt binary
 
-Tagged releases publish static binaries (Linux, macOS, Windows; amd64 and arm64 where applicable) with a `checksums.txt` on the [Releases](https://github.com/OriginalDaniel02/dbguard/releases) page.
+Tagged releases publish static binaries (Linux, macOS, Windows; amd64 and arm64 where applicable) with a `checksums.txt` on the [Releases](https://github.com/danieljava05/dbguard/releases) page.
 
 ```bash
 sha256sum -c --ignore-missing checksums.txt
@@ -199,13 +199,13 @@ sha256sum -c --ignore-missing checksums.txt
 ### With Go
 
 ```bash
-go install github.com/OriginalDaniel02/dbguard/cmd/dbguard@latest
+go install github.com/danieljava05/dbguard/cmd/dbguard@latest
 ```
 
 ### From source
 
 ```bash
-git clone https://github.com/OriginalDaniel02/dbguard.git
+git clone https://github.com/danieljava05/dbguard.git
 cd dbguard
 CGO_ENABLED=0 go build -o dbguard ./cmd/dbguard
 ```
@@ -309,7 +309,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: OriginalDaniel02/dbguard@v0.5.0
+      - uses: danieljava05/dbguard@v0.5.0
         with:
           dsn: ${{ secrets.DBGUARD_READONLY_DSN }}   # optional: real table sizes
           migrations-path: db/migration
@@ -321,7 +321,7 @@ What reviewers see on the pull request (a real comment posted by the Action):
 
 Pinning `@v0.5.0` installs exactly that release (checksum-verified), so there is nothing else to configure. For supply-chain safety
 you can pin a commit SHA instead; `@v0` follows the latest 0.x release. *(Before v0.5.0 the Action lived at
-`OriginalDaniel02/dbguard/action@v0.4.0`; those older tags keep working.)*
+`danieljava05/dbguard/action@v0.4.0`; those older tags keep working.)*
 
 | Input | Default | Description |
 |---|---|---|
@@ -343,7 +343,7 @@ The same check runs on GitLab merge requests. Include the template in your `.git
 
 ```yaml
 include:
-  - remote: https://raw.githubusercontent.com/OriginalDaniel02/dbguard/v0.4.0/gitlab/dbguard.gitlab-ci.yml
+  - remote: https://raw.githubusercontent.com/danieljava05/dbguard/v0.4.0/gitlab/dbguard.gitlab-ci.yml
 ```
 
 Then add these CI/CD variables (Settings > CI/CD > Variables, masked):

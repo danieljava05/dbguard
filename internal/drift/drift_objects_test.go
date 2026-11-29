@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/OriginalDaniel02/dbguard/internal/snapshot"
+	"github.com/danieljava05/dbguard/internal/snapshot"
 )
 
 func withObjects() *snapshot.Schema {

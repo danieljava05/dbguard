@@ -12,10 +12,10 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/OriginalDaniel02/dbguard/internal/mysqldb"
-	"github.com/OriginalDaniel02/dbguard/internal/pg"
-	"github.com/OriginalDaniel02/dbguard/internal/report"
-	"github.com/OriginalDaniel02/dbguard/internal/rules"
+	"github.com/danieljava05/dbguard/internal/mysqldb"
+	"github.com/danieljava05/dbguard/internal/pg"
+	"github.com/danieljava05/dbguard/internal/report"
+	"github.com/danieljava05/dbguard/internal/rules"
 )
 
 const usage = `usage: dbguard <command> [flags]

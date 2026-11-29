@@ -13,8 +13,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/OriginalDaniel02/dbguard/internal/drift"
-	"github.com/OriginalDaniel02/dbguard/internal/snapshot"
+	"github.com/danieljava05/dbguard/internal/drift"
+	"github.com/danieljava05/dbguard/internal/snapshot"
 )
 
 // TimeLayout is the file name layout `drift --save-dir` uses: 20261006T060000Z.json.

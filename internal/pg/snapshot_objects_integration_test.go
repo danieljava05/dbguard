@@ -7,8 +7,8 @@ import (
 
 	"github.com/jackc/pgx/v5"
 
-	"github.com/OriginalDaniel02/dbguard/internal/drift"
-	"github.com/OriginalDaniel02/dbguard/internal/snapshot"
+	"github.com/danieljava05/dbguard/internal/drift"
+	"github.com/danieljava05/dbguard/internal/snapshot"
 )
 
 // keep restricts a snapshot to the objects this test created.

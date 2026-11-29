@@ -11,7 +11,7 @@ import (
 
 	_ "github.com/go-sql-driver/mysql"
 
-	"github.com/OriginalDaniel02/dbguard/internal/report"
+	"github.com/danieljava05/dbguard/internal/report"
 )
 
 func myMigration(t *testing.T, sql string) string {

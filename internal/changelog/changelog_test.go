@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/OriginalDaniel02/dbguard/internal/drift"
-	"github.com/OriginalDaniel02/dbguard/internal/snapshot"
+	"github.com/danieljava05/dbguard/internal/drift"
+	"github.com/danieljava05/dbguard/internal/snapshot"
 )
 
 func table(name string, cols ...snapshot.Column) snapshot.Table {

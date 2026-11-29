@@ -1,6 +1,6 @@
 name: "DB Guard: database migration safety check"
 description: "Warns on PRs when a PostgreSQL or MySQL migration (Flyway, Liquibase) will lock production. One PR comment, fails on risk."
-author: OriginalDaniel02
+author: danieljava05
 branding:
   icon: shield
   color: blue

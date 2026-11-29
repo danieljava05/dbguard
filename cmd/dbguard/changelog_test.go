@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/OriginalDaniel02/dbguard/internal/changelog"
-	"github.com/OriginalDaniel02/dbguard/internal/snapshot"
+	"github.com/danieljava05/dbguard/internal/changelog"
+	"github.com/danieljava05/dbguard/internal/snapshot"
 )
 
 func clDay(n int) time.Time { return time.Date(2026, 10, n, 6, 0, 0, 0, time.UTC) }

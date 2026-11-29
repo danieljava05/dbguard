@@ -1,7 +1,7 @@
 package rules
 
 import (
-	pgquery "github.com/OriginalDaniel02/dbguard/internal/pgquery"
+	pgquery "github.com/danieljava05/dbguard/internal/pgquery"
 	pg_query "github.com/pganalyze/pg_query_go/v6"
 )
 

@@ -7,8 +7,8 @@ import (
 	"io"
 	"os"
 
-	"github.com/OriginalDaniel02/dbguard/internal/gitlab"
-	"github.com/OriginalDaniel02/dbguard/internal/report"
+	"github.com/danieljava05/dbguard/internal/gitlab"
+	"github.com/danieljava05/dbguard/internal/report"
 )
 
 // noMigrationsBody replaces an earlier warning once the MR no longer touches migrations.

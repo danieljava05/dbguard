@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/OriginalDaniel02/dbguard/internal/report"
+	"github.com/danieljava05/dbguard/internal/report"
 )
 
 func lqFile(name string) string { return filepath.Join("..", "..", "testdata", "liquibase", name) }

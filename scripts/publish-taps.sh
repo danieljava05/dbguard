@@ -8,7 +8,7 @@
 set -euo pipefail
 
 tag="${1:?usage: publish-taps.sh <tag, e.g. v0.5.0>}"
-owner="OriginalDaniel02"
+owner="danieljava05"
 here="$(cd "$(dirname "$0")" && pwd)"
 work="$(mktemp -d)"
 trap 'rm -rf "$work"' EXIT

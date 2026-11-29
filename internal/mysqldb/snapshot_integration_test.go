@@ -5,8 +5,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/OriginalDaniel02/dbguard/internal/drift"
-	"github.com/OriginalDaniel02/dbguard/internal/snapshot"
+	"github.com/danieljava05/dbguard/internal/drift"
+	"github.com/danieljava05/dbguard/internal/snapshot"
 )
 
 // keepMy restricts a snapshot to the objects this test created.

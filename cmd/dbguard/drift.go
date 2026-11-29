@@ -13,11 +13,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/OriginalDaniel02/dbguard/internal/drift"
-	"github.com/OriginalDaniel02/dbguard/internal/mysqldb"
-	"github.com/OriginalDaniel02/dbguard/internal/notify"
-	"github.com/OriginalDaniel02/dbguard/internal/pg"
-	"github.com/OriginalDaniel02/dbguard/internal/snapshot"
+	"github.com/danieljava05/dbguard/internal/drift"
+	"github.com/danieljava05/dbguard/internal/mysqldb"
+	"github.com/danieljava05/dbguard/internal/notify"
+	"github.com/danieljava05/dbguard/internal/pg"
+	"github.com/danieljava05/dbguard/internal/snapshot"
 )
 
 // takeSnapshot connects read-only and snapshots the schema. A variable so tests

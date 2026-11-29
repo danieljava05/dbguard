@@ -3,9 +3,9 @@ package main
 import (
 	"os"
 
-	"github.com/OriginalDaniel02/dbguard/internal/javamig"
-	"github.com/OriginalDaniel02/dbguard/internal/override"
-	"github.com/OriginalDaniel02/dbguard/internal/rules"
+	"github.com/danieljava05/dbguard/internal/javamig"
+	"github.com/danieljava05/dbguard/internal/override"
+	"github.com/danieljava05/dbguard/internal/rules"
 )
 
 // analyzeJava checks a Flyway Java migration. It never runs the Java: the SQL string literals

@@ -11,7 +11,7 @@ import (
 	"os"
 	"sync"
 
-	"github.com/OriginalDaniel02/dbguard/internal/pgquery/internal/wasm"
+	"github.com/danieljava05/dbguard/internal/pgquery/internal/wasm"
 	"github.com/tetratelabs/wazero"
 	"github.com/tetratelabs/wazero/api"
 	"github.com/tetratelabs/wazero/experimental"

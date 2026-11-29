@@ -8,7 +8,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/OriginalDaniel02/dbguard/internal/snapshot"
+	"github.com/danieljava05/dbguard/internal/snapshot"
 )
 
 // Snapshot reads the schema of the connection's database (tables, columns, indexes,

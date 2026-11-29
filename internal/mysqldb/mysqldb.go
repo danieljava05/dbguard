@@ -14,7 +14,7 @@ import (
 
 	"github.com/go-sql-driver/mysql"
 
-	"github.com/OriginalDaniel02/dbguard/internal/rules"
+	"github.com/danieljava05/dbguard/internal/rules"
 )
 
 // Stats implements rules.Stats and rules.ColumnTyper against MySQL.

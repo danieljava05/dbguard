@@ -7,7 +7,7 @@ import (
 	"io"
 	"strings"
 
-	"github.com/OriginalDaniel02/dbguard/internal/rules"
+	"github.com/danieljava05/dbguard/internal/rules"
 )
 
 // Marker lets the GitHub Action find and update its own PR comment.

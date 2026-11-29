@@ -9,7 +9,7 @@ import (
 	"sort"
 	"time"
 
-	"github.com/OriginalDaniel02/dbguard/internal/drift"
+	"github.com/danieljava05/dbguard/internal/drift"
 )
 
 // nowFn is replaceable in tests.

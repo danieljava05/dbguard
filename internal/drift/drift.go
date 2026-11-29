@@ -7,7 +7,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/OriginalDaniel02/dbguard/internal/snapshot"
+	"github.com/danieljava05/dbguard/internal/snapshot"
 )
 
 // Kinds of difference.

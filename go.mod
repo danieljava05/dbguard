@@ -1,4 +1,4 @@
-module github.com/OriginalDaniel02/dbguard
+module github.com/danieljava05/dbguard
 
 go 1.27.0
 

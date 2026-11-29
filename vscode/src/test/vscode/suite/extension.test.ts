@@ -25,7 +25,7 @@ const codeOf = (d: vscode.Diagnostic) => (typeof d.code === 'object' ? String(d.
 const config = () => vscode.workspace.getConfiguration('dbguard');
 
 async function api(): Promise<Api> {
-	const ext = vscode.extensions.getExtension('OriginalDaniel02.dbguard');
+	const ext = vscode.extensions.getExtension('danieljava05.dbguard');
 	assert.ok(ext, 'the extension is installed in the test host');
 	return (await ext!.activate()) as Api;
 }

@@ -6,7 +6,7 @@ gets the whole tool ignored, and one that misses a real lock gives false confide
 ## Setup
 
 ```bash
-git clone https://github.com/OriginalDaniel02/dbguard.git && cd dbguard
+git clone https://github.com/danieljava05/dbguard.git && cd dbguard
 go test ./...          # unit tests; needs only Go (no C compiler)
 ```
 

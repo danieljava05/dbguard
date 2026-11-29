@@ -18,7 +18,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/OriginalDaniel02/dbguard/internal/rules"
+	"github.com/danieljava05/dbguard/internal/rules"
 )
 
 var re = regexp.MustCompile(`^\s*(?:--|#|//|<!--)\s*dbguard:ignore\s+([a-z0-9-]+)(?:\s+reason:\s*(.*?))?\s*(?:-->)?\s*$`)

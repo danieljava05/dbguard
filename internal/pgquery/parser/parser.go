@@ -2,6 +2,6 @@
 
 package parser
 
-import "github.com/OriginalDaniel02/dbguard/internal/pgquery/internal/pgerror"
+import "github.com/danieljava05/dbguard/internal/pgquery/internal/pgerror"
 
 type Error = pgerror.Error

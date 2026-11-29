@@ -10,8 +10,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/OriginalDaniel02/dbguard/internal/report"
-	"github.com/OriginalDaniel02/dbguard/internal/rules"
+	"github.com/danieljava05/dbguard/internal/report"
+	"github.com/danieljava05/dbguard/internal/rules"
 )
 
 func javaFile(name string) string { return filepath.Join("..", "..", "testdata", "java", name) }

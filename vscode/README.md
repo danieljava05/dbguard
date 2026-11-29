@@ -14,14 +14,14 @@ V3__add_index.sql
       Safer: CREATE INDEX CONCURRENTLY (must run outside a transaction; ...)         DB Guard (create-index)
 ```
 
-It is a thin wrapper around the [`dbguard`](https://github.com/OriginalDaniel02/dbguard) command line tool, so what you
+It is a thin wrapper around the [`dbguard`](https://github.com/danieljava05/dbguard) command line tool, so what you
 see in the editor is exactly what your CI check will say. Nothing is sent anywhere, and database access (when you
 configure it) is read-only.
 
 ## Requirements
 
 The `dbguard` binary, **version 0.4.0 or newer**, on your `PATH` (or set `dbguard.path`). Download it from the
-[releases page](https://github.com/OriginalDaniel02/dbguard/releases), then check:
+[releases page](https://github.com/danieljava05/dbguard/releases), then check:
 
 ```bash
 dbguard version

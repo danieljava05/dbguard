@@ -10,7 +10,7 @@ import (
 	"github.com/pingcap/tidb/pkg/parser/ast"
 	_ "github.com/pingcap/tidb/pkg/parser/test_driver" // value expression implementation for the parser
 
-	"github.com/OriginalDaniel02/dbguard/internal/estimate"
+	"github.com/danieljava05/dbguard/internal/estimate"
 )
 
 // MySQL rules. Each classification was verified against a real MySQL 8.0.46 by

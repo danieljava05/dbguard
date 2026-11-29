@@ -8,8 +8,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/OriginalDaniel02/dbguard/internal/changelog"
-	"github.com/OriginalDaniel02/dbguard/internal/drift"
+	"github.com/danieljava05/dbguard/internal/changelog"
+	"github.com/danieljava05/dbguard/internal/drift"
 )
 
 // parseWhen reads a point in time: 2026-10-01, 2026-10-01T06:00:00Z, or a relative

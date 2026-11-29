@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/OriginalDaniel02/dbguard/internal/snapshot"
+	"github.com/danieljava05/dbguard/internal/snapshot"
 )
 
 // harness runs `dbguard drift` repeatedly against a mutable fake database and

@@ -6,8 +6,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/OriginalDaniel02/dbguard/internal/estimate"
-	"github.com/OriginalDaniel02/dbguard/internal/rules"
+	"github.com/danieljava05/dbguard/internal/estimate"
+	"github.com/danieljava05/dbguard/internal/rules"
 )
 
 func sample() []File {

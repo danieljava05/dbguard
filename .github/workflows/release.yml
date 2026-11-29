@@ -49,8 +49,8 @@ jobs:
           platforms: linux/amd64,linux/arm64
           push: true
           tags: |
-            ghcr.io/originaldaniel02/dbguard:${{ github.ref_name }}
-            ghcr.io/originaldaniel02/dbguard:latest
+            ghcr.io/danieljava05/dbguard:${{ github.ref_name }}
+            ghcr.io/danieljava05/dbguard:latest
       - uses: actions/setup-node@v4
         with:
           node-version: 22

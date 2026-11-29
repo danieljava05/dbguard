@@ -8,11 +8,11 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/OriginalDaniel02/dbguard/internal/flyway"
-	"github.com/OriginalDaniel02/dbguard/internal/javamig"
-	"github.com/OriginalDaniel02/dbguard/internal/liquibase"
-	"github.com/OriginalDaniel02/dbguard/internal/override"
-	"github.com/OriginalDaniel02/dbguard/internal/rules"
+	"github.com/danieljava05/dbguard/internal/flyway"
+	"github.com/danieljava05/dbguard/internal/javamig"
+	"github.com/danieljava05/dbguard/internal/liquibase"
+	"github.com/danieljava05/dbguard/internal/override"
+	"github.com/danieljava05/dbguard/internal/rules"
 )
 
 // analyze checks one migration file. Plain SQL (Flyway, or Liquibase "formatted

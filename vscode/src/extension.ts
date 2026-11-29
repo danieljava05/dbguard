@@ -18,8 +18,8 @@ import { BinaryNotFound, Handle, checkVersion, runChangelog, runCheck } from './
 
 const SOURCE = 'DB Guard';
 const LANGUAGES = ['sql', 'xml', 'yaml', 'json', 'java'];
-const DOCS = vscode.Uri.parse('https://github.com/OriginalDaniel02/dbguard#risk-rules');
-const RELEASES = vscode.Uri.parse('https://github.com/OriginalDaniel02/dbguard/releases');
+const DOCS = vscode.Uri.parse('https://github.com/danieljava05/dbguard#risk-rules');
+const RELEASES = vscode.Uri.parse('https://github.com/danieljava05/dbguard/releases');
 
 interface DocState {
 	seq: number;
@@ -362,7 +362,7 @@ export function activate(context: vscode.ExtensionContext): Api {
 					'Open setting',
 				);
 				if (choice === 'Open docs') {
-					void vscode.env.openExternal(vscode.Uri.parse('https://github.com/OriginalDaniel02/dbguard#schema-changelog-when-did-that-column-change'));
+					void vscode.env.openExternal(vscode.Uri.parse('https://github.com/danieljava05/dbguard#schema-changelog-when-did-that-column-change'));
 				} else if (choice === 'Open setting') {
 					void vscode.commands.executeCommand('workbench.action.openSettings', 'dbguard.snapshotsDir');
 				}

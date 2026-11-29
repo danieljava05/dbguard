@@ -11,7 +11,7 @@ tag="${1:?usage: package-managers.sh <tag, e.g. v0.5.0> <checksums.txt> <outdir>
 sums="${2:?checksums.txt}"
 out="${3:?outdir}"
 version="${tag#v}"
-repo="OriginalDaniel02/dbguard"
+repo="danieljava05/dbguard"
 base="https://github.com/${repo}/releases/download/${tag}"
 
 sha() {

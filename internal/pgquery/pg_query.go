@@ -1,7 +1,7 @@
 package pg_query //nolint:revive // Keep package name aligned with existing public API.
 
 import (
-	"github.com/OriginalDaniel02/dbguard/internal/pgquery/parser"
+	"github.com/danieljava05/dbguard/internal/pgquery/parser"
 	pganalyze "github.com/pganalyze/pg_query_go/v6"
 	"google.golang.org/protobuf/proto"
 )
